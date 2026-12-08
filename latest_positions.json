@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T00:47:22.640019+00:00",
+  "generatedAt": "2026-12-08T11:22:48.015043+00:00",
   "vessels": [
     {
       "mmsi": "247007400",
@@ -17,13 +17,13 @@
       "mmsi": "247213200",
       "name": "MARIA BUONO",
       "operatorId": "medmar",
-      "latitude": 40.75095,
-      "longitude": 13.90802,
-      "speedKnots": 0,
-      "observedAt": "2026-12-06T12:27:17.245747+00:00",
-      "portId": "casamicciola",
-      "distanceMeters": 167,
-      "atPort": true
+      "latitude": 40.77528,
+      "longitude": 14.07455,
+      "speedKnots": 12.4,
+      "observedAt": "2026-12-08T11:22:48.015043+00:00",
+      "portId": "procida",
+      "distanceMeters": 4239,
+      "atPort": false
     },
     {
       "mmsi": "247375500",
