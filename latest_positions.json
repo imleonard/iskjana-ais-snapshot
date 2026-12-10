@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T22:20:53.043639+00:00",
+  "generatedAt": "2026-12-10T10:34:56.501449+00:00",
   "vessels": [
     {
       "mmsi": "247007400",
@@ -17,13 +17,13 @@
       "mmsi": "247213200",
       "name": "MARIA BUONO",
       "operatorId": "medmar",
-      "latitude": 40.77528,
-      "longitude": 14.07455,
-      "speedKnots": 12.4,
-      "observedAt": "2026-12-08T11:22:48.015043+00:00",
-      "portId": "procida",
-      "distanceMeters": 4239,
-      "atPort": false
+      "latitude": 40.82417,
+      "longitude": 14.1172,
+      "speedKnots": 0,
+      "observedAt": "2026-12-10T10:34:56.501449+00:00",
+      "portId": "pozzuoli",
+      "distanceMeters": 80,
+      "atPort": true
     },
     {
       "mmsi": "247375500",
@@ -149,13 +149,13 @@
       "mmsi": "247050100",
       "name": "ACAPULCO JET",
       "operatorId": "alilauro",
-      "latitude": 40.7963,
-      "longitude": 14.21529,
-      "speedKnots": 27.4,
-      "observedAt": "2026-11-27T14:58:57.096295+00:00",
-      "portId": "napoli_molo_beverello",
-      "distanceMeters": 5761,
-      "atPort": false
+      "latitude": 40.74964,
+      "longitude": 13.94822,
+      "speedKnots": 24.8,
+      "observedAt": "2026-12-10T10:34:56.501449+00:00",
+      "portId": "ischia_porto",
+      "distanceMeters": 515,
+      "atPort": true
     },
     {
       "mmsi": "247161800",
