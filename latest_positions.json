@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-10T10:34:56.501449+00:00",
+  "generatedAt": "2026-12-11T03:49:44.428385+00:00",
   "vessels": [
     {
       "mmsi": "247007400",
       "name": "BENITO BUONO",
       "operatorId": "medmar",
-      "latitude": 40.82362,
-      "longitude": 14.11693,
-      "speedKnots": 0,
-      "observedAt": "2026-11-28T04:49:52.042224+00:00",
-      "portId": "pozzuoli",
-      "distanceMeters": 85,
-      "atPort": true
+      "latitude": 40.75896,
+      "longitude": 13.96793,
+      "speedKnots": 11.3,
+      "observedAt": "2026-12-11T03:49:44.428385+00:00",
+      "portId": "ischia_porto",
+      "distanceMeters": 1969,
+      "atPort": false
     },
     {
       "mmsi": "247213200",
