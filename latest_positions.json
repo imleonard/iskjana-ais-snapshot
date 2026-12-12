@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-11T20:15:16.218664+00:00",
+  "generatedAt": "2026-12-12T10:35:40.072553+00:00",
   "vessels": [
     {
       "mmsi": "247007400",
       "name": "BENITO BUONO",
       "operatorId": "medmar",
-      "latitude": 40.75896,
-      "longitude": 13.96793,
-      "speedKnots": 11.3,
-      "observedAt": "2026-12-11T03:49:44.428385+00:00",
-      "portId": "ischia_porto",
-      "distanceMeters": 1969,
-      "atPort": false
+      "latitude": 40.77436,
+      "longitude": 14.02464,
+      "speedKnots": 11.2,
+      "observedAt": "2026-12-12T10:35:40.072553+00:00",
+      "portId": "procida",
+      "distanceMeters": 991,
+      "atPort": true
     },
     {
       "mmsi": "247213200",
@@ -41,13 +41,13 @@
       "mmsi": "247058700",
       "name": "SNAV ALCIONE",
       "operatorId": "snav",
-      "latitude": 40.80532,
-      "longitude": 14.2529,
-      "speedKnots": 24.1,
-      "observedAt": "2026-12-09T07:05:01.059693+00:00",
+      "latitude": 40.83653,
+      "longitude": 14.25804,
+      "speedKnots": 1.5,
+      "observedAt": "2026-12-12T10:35:40.072553+00:00",
       "portId": "napoli_molo_beverello",
-      "distanceMeters": 3685,
-      "atPort": false
+      "distanceMeters": 321,
+      "atPort": true
     },
     {
       "mmsi": "247058800",
