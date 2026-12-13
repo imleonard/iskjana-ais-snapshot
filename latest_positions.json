@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-13T02:18:52.050654+00:00",
+  "generatedAt": "2026-12-13T16:15:29.993920+00:00",
   "vessels": [
     {
       "mmsi": "247007400",
       "name": "BENITO BUONO",
       "operatorId": "medmar",
-      "latitude": 40.7453,
-      "longitude": 13.93959,
-      "speedKnots": 0,
-      "observedAt": "2026-12-13T02:18:52.050654+00:00",
-      "portId": "ischia_porto",
-      "distanceMeters": 1048,
-      "atPort": true
+      "latitude": 40.77203,
+      "longitude": 14.0046,
+      "speedKnots": 11.7,
+      "observedAt": "2026-12-13T16:15:29.993920+00:00",
+      "portId": "procida",
+      "distanceMeters": 1934,
+      "atPort": false
     },
     {
       "mmsi": "247213200",
@@ -137,13 +137,13 @@
       "mmsi": "247055900",
       "name": "ROSARIA LAURO",
       "operatorId": "alilauro",
-      "latitude": 40.84297,
-      "longitude": 14.27025,
+      "latitude": 40.83757,
+      "longitude": 14.25523,
       "speedKnots": 0,
-      "observedAt": "2026-11-30T09:59:53.488229+00:00",
+      "observedAt": "2026-12-13T16:15:29.993920+00:00",
       "portId": "napoli_molo_beverello",
-      "distanceMeters": 1367,
-      "atPort": false
+      "distanceMeters": 95,
+      "atPort": true
     },
     {
       "mmsi": "247050100",
