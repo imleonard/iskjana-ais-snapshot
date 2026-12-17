@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-12-17T07:18:12.487863+00:00",
+  "generatedAt": "2026-12-17T14:29:30.006729+00:00",
   "vessels": [
     {
       "mmsi": "247007400",
       "name": "BENITO BUONO",
       "operatorId": "medmar",
-      "latitude": 40.74534,
-      "longitude": 13.93965,
-      "speedKnots": 0,
-      "observedAt": "2026-12-15T22:09:46.956147+00:00",
-      "portId": "ischia_porto",
-      "distanceMeters": 1043,
-      "atPort": true
+      "latitude": 40.77611,
+      "longitude": 14.03074,
+      "speedKnots": 11.4,
+      "observedAt": "2026-12-17T14:29:30.006729+00:00",
+      "portId": "procida",
+      "distanceMeters": 1248,
+      "atPort": false
     },
     {
       "mmsi": "247213200",
       "name": "MARIA BUONO",
       "operatorId": "medmar",
-      "latitude": 40.82417,
-      "longitude": 14.1172,
-      "speedKnots": 0,
-      "observedAt": "2026-12-10T10:34:56.501449+00:00",
-      "portId": "pozzuoli",
-      "distanceMeters": 80,
-      "atPort": true
+      "latitude": 40.77719,
+      "longitude": 14.0578,
+      "speedKnots": 12.4,
+      "observedAt": "2026-12-17T14:29:30.006729+00:00",
+      "portId": "procida",
+      "distanceMeters": 2985,
+      "atPort": false
     },
     {
       "mmsi": "247375500",
