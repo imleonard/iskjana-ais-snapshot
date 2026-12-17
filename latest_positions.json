@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T01:09:54.230849+00:00",
+  "generatedAt": "2026-12-17T07:18:12.487863+00:00",
   "vessels": [
     {
       "mmsi": "247007400",
@@ -149,12 +149,12 @@
       "mmsi": "247050100",
       "name": "ACAPULCO JET",
       "operatorId": "alilauro",
-      "latitude": 40.74964,
-      "longitude": 13.94822,
-      "speedKnots": 24.8,
-      "observedAt": "2026-12-10T10:34:56.501449+00:00",
-      "portId": "ischia_porto",
-      "distanceMeters": 515,
+      "latitude": 40.73894,
+      "longitude": 13.85918,
+      "speedKnots": 0,
+      "observedAt": "2026-12-17T07:18:12.487863+00:00",
+      "portId": "forio",
+      "distanceMeters": 889,
       "atPort": true
     },
     {
