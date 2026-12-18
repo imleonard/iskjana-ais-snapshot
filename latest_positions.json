@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-18T07:56:15.583064+00:00",
+  "generatedAt": "2026-12-18T14:47:34.859293+00:00",
   "vessels": [
     {
       "mmsi": "247007400",
       "name": "BENITO BUONO",
       "operatorId": "medmar",
-      "latitude": 40.77622,
-      "longitude": 14.05196,
-      "speedKnots": 10.6,
-      "observedAt": "2026-12-18T07:56:15.583064+00:00",
+      "latitude": 40.77521,
+      "longitude": 14.06201,
+      "speedKnots": 11,
+      "observedAt": "2026-12-18T14:47:34.859293+00:00",
       "portId": "procida",
-      "distanceMeters": 2498,
+      "distanceMeters": 3227,
       "atPort": false
     },
     {
