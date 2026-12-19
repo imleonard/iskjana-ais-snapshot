@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T01:57:42.748375+00:00",
+  "generatedAt": "2026-12-19T07:42:26.440826+00:00",
   "vessels": [
     {
       "mmsi": "247007400",
@@ -41,13 +41,13 @@
       "mmsi": "247058700",
       "name": "SNAV ALCIONE",
       "operatorId": "snav",
-      "latitude": 40.79192,
-      "longitude": 14.20762,
-      "speedKnots": 20,
-      "observedAt": "2026-12-18T07:56:15.583064+00:00",
-      "portId": "napoli_molo_beverello",
-      "distanceMeters": 6537,
-      "atPort": false
+      "latitude": 40.7506,
+      "longitude": 13.90702,
+      "speedKnots": 0,
+      "observedAt": "2026-12-19T07:42:26.440826+00:00",
+      "portId": "casamicciola",
+      "distanceMeters": 255,
+      "atPort": true
     },
     {
       "mmsi": "247058800",
