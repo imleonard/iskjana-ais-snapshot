@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T04:14:24.100500+00:00",
+  "generatedAt": "2026-12-22T11:43:21.962555+00:00",
   "vessels": [
     {
       "mmsi": "247007400",
@@ -77,13 +77,13 @@
       "mmsi": "247047400",
       "name": "NETTUNO JET",
       "operatorId": "alilauro",
-      "latitude": 40.78589,
-      "longitude": 14.10577,
-      "speedKnots": 28.4,
-      "observedAt": "2026-11-21T16:54:32.585822+00:00",
-      "portId": "pozzuoli",
-      "distanceMeters": 4328,
-      "atPort": false
+      "latitude": 40.7442,
+      "longitude": 13.93919,
+      "speedKnots": 0,
+      "observedAt": "2026-12-22T11:43:21.962555+00:00",
+      "portId": "ischia_porto",
+      "distanceMeters": 1098,
+      "atPort": true
     },
     {
       "mmsi": "247055800",
